@@ -18,10 +18,9 @@
 @font-face{font-family:'Inter';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/inter-latin-500-normal.woff2) format('woff2')}
 @font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/inter-latin-600-normal.woff2) format('woff2')}
 @font-face{font-family:'Inter';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/inter-latin-700-normal.woff2) format('woff2')}
-@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/source-serif-4-latin-400-normal.woff2) format('woff2')}
-@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/source-serif-4-latin-500-normal.woff2) format('woff2')}
-@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/source-serif-4-latin-600-normal.woff2) format('woff2')}
-@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/source-serif-4-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Libre Caslon Text';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/libre-caslon-text-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Libre Caslon Text';font-style:italic;font-weight:400;font-display:swap;src:url(fonts/libre-caslon-text-latin-400-italic.woff2) format('woff2')}
+@font-face{font-family:'Libre Caslon Text';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/libre-caslon-text-latin-700-normal.woff2) format('woff2')}
 @font-face{font-family:'Caveat';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/caveat-latin-500-normal.woff2) format('woff2')}
 @font-face{font-family:'Caveat';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/caveat-latin-600-normal.woff2) format('woff2')}
 </style>
@@ -106,8 +105,8 @@
 @media (max-width:1000px){.work-grid{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:560px){.work-grid{grid-template-columns:1fr}}
 .work-card{border-radius:10px;padding:1.6rem 1.4rem 1.4rem;display:flex;flex-direction:column}
-.work-card__num{font-family:'Source Serif 4',serif;font-size:2.4rem;font-weight:700;line-height:1;opacity:.35;margin-bottom:1rem}
-.work-card h3{font-family:'Source Serif 4',serif;font-size:1.3rem;margin:0 0 .6rem;color:inherit}
+.work-card__num{font-family:'Libre Caslon Text',serif;font-size:2.4rem;font-weight:700;line-height:1;opacity:.35;margin-bottom:1rem}
+.work-card h3{font-family:'Libre Caslon Text',serif;font-size:1.3rem;margin:0 0 .6rem;color:inherit}
 .work-card p{margin:0;font-size:.97rem;line-height:1.55}
 .work-card--burgundy{background:var(--burgundy);color:var(--cream)}
 .work-card--burgundy p{color:rgba(245,239,227,.85)}
@@ -125,7 +124,7 @@
 .tl-step{position:relative}
 .tl-dot{position:absolute;left:-2rem;top:.25rem;width:1rem;height:1rem;border-radius:50%;background:var(--cream);border:2px solid var(--accent);z-index:1}
 .tl-label{display:block;font-family:'Inter',sans-serif;font-size:.78rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:.4rem}
-.tl-step h3{font-family:'Source Serif 4',serif;font-size:clamp(1.25rem,2vw,1.5rem);margin:0 0 .7rem}
+.tl-step h3{font-family:'Libre Caslon Text',serif;font-size:clamp(1.25rem,2vw,1.5rem);margin:0 0 .7rem}
 .tl-step p{color:var(--ink-soft);font-size:1rem}
 @media (min-width:900px){
   .timeline{grid-template-columns:repeat(3,1fr);gap:2.5rem;padding:2.6rem 0 0}
@@ -145,7 +144,7 @@
 .js-tl .timeline.tl-in .tl-step:nth-child(3),.js-tl .timeline.tl-in .tl-step:nth-child(3) .tl-dot{transition-delay:1.25s}
 @media (prefers-reduced-motion: reduce){.js-tl .timeline{--tl-p:1}.js-tl .tl-step,.js-tl .tl-dot{opacity:1!important;transform:none!important;transition:none!important}.js-tl .timeline::after{transition:none}}
 .article h3{font-size:1.2rem}
-.pillar details > summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.3rem 0;color:var(--teal);font-family:'Source Serif 4',serif;font-size:clamp(1.1rem,2.2vw,1.55rem);font-weight:500;line-height:1.3;transition:padding .25s ease,color .25s ease}
+.pillar details > summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.3rem 0;color:var(--teal);font-family:'Libre Caslon Text',serif;font-size:clamp(1.1rem,2.2vw,1.55rem);font-weight:500;line-height:1.3;transition:padding .25s ease,color .25s ease}
 .pillar details > summary::-webkit-details-marker{display:none}
 .pillar details > summary:hover{padding-left:1rem;color:var(--burgundy)}
 .pillar details > summary:focus-visible{outline:2px solid var(--burgundy);outline-offset:4px}
@@ -168,21 +167,21 @@
 .ring text{font-family:'Inter',sans-serif;font-weight:700;font-size:12.5px;letter-spacing:.12em;fill:var(--cream)}
 .levels{list-style:none;margin:1.6rem 0 0;padding:0;display:grid;gap:1.6rem}
 .levels li{display:grid;grid-template-columns:2.6rem minmax(0,1fr);gap:1rem;align-items:start}
-.levels__num{font-family:'Source Serif 4',serif;font-weight:700;font-size:2.6rem;line-height:.9;color:var(--accent)}
+.levels__num{font-family:'Libre Caslon Text',serif;font-weight:700;font-size:2.6rem;line-height:.9;color:var(--accent)}
 .levels h3{font-family:'Inter',sans-serif;font-size:1.02rem;font-weight:600;margin:0 0 .35rem;color:var(--teal)}
 .levels p{margin:0;color:var(--ink-soft)}
 @media (max-width:800px){.ring-wrap{grid-template-columns:1fr}.ring-fig{max-width:300px}}
 .quote{margin:2.8rem 0;padding:0}
-.quote blockquote{margin:0;font-family:'Source Serif 4',serif;font-size:1.12rem;line-height:1.6;color:var(--teal)}
+.quote blockquote{margin:0;font-family:'Libre Caslon Text',serif;font-size:1.12rem;line-height:1.6;color:var(--teal)}
 .quote blockquote p{margin:0 0 1rem}
 .quote figcaption{display:flex;flex-direction:column;gap:.2rem;margin-top:.6rem}
-.quote figcaption strong{font-family:'Source Serif 4',serif;font-size:1.25rem;color:var(--accent)}
+.quote figcaption strong{font-family:'Libre Caslon Text',serif;font-size:1.25rem;color:var(--accent)}
 .quote figcaption span{font-size:.78rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
 .qs{margin:3rem 0;padding:2.2rem 0 1.6rem;border-top:1px solid var(--taupe-deep);border-bottom:1px solid var(--taupe-deep);position:relative}
 .qs .quote{margin:.6rem 0 0;background:none;padding:0;border-radius:0;max-width:none}
 .qs blockquote{font-style:italic;font-size:clamp(1.15rem,1.8vw,1.3rem);line-height:1.55;color:var(--teal);margin:0 0 1rem}
 .qs blockquote p{margin:0 0 .8rem}
-.qs__mark{display:block;font-family:'Source Serif 4',serif;font-size:4.5rem;line-height:.6;color:var(--taupe-deep);height:2rem}
+.qs__mark{display:block;font-family:'Libre Caslon Text',serif;font-size:4.5rem;line-height:.6;color:var(--taupe-deep);height:2rem}
 .qs__nav{display:none}
 .js-qs .qs__track{display:grid}
 .js-qs .qs .quote{grid-area:1/1;opacity:0;visibility:hidden;transition:opacity .5s ease,visibility .5s}
@@ -201,12 +200,12 @@
 .value-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:minmax(0,1fr);max-width:760px;border-bottom:1px solid var(--taupe-deep)}
 .value-list li{display:flex;flex-direction:column;gap:.25rem;padding:1.1rem 0 1.1rem 1.6rem;border-top:1px solid var(--taupe-deep);position:relative}
 .value-list li::before{content:"";position:absolute;left:0;top:1.45rem;width:.55rem;height:.55rem;border-radius:50%;background:var(--burgundy)}
-.value-list strong{font-family:'Source Serif 4',serif;font-weight:600;font-size:1.08rem;color:var(--burgundy)}
+.value-list strong{font-family:'Libre Caslon Text',serif;font-weight:600;font-size:1.08rem;color:var(--burgundy)}
 .value-list span{color:var(--ink-soft);font-size:.97rem}
 @media (max-width:700px){.value-list{grid-template-columns:1fr}}
 .fund-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.3rem 2.2rem;margin:1.4rem 0 0}
 .fund-list div{border-left:2px solid var(--taupe-deep);padding-left:1rem}
-.fund-list dt{font-family:'Source Serif 4',serif;font-weight:600;font-size:1.08rem;color:var(--burgundy)}
+.fund-list dt{font-family:'Libre Caslon Text',serif;font-weight:600;font-size:1.08rem;color:var(--burgundy)}
 .fund-list dd{margin:.2rem 0 0;color:var(--ink-soft);font-size:.97rem}
 @media (max-width:600px){.fund-list{grid-template-columns:1fr}}
 .acute{margin:0 0 1rem}

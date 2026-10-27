@@ -18,10 +18,9 @@
 @font-face{font-family:'Inter';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/inter-latin-500-normal.woff2) format('woff2')}
 @font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/inter-latin-600-normal.woff2) format('woff2')}
 @font-face{font-family:'Inter';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/inter-latin-700-normal.woff2) format('woff2')}
-@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/source-serif-4-latin-400-normal.woff2) format('woff2')}
-@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/source-serif-4-latin-500-normal.woff2) format('woff2')}
-@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/source-serif-4-latin-600-normal.woff2) format('woff2')}
-@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/source-serif-4-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Libre Caslon Text';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/libre-caslon-text-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Libre Caslon Text';font-style:italic;font-weight:400;font-display:swap;src:url(fonts/libre-caslon-text-latin-400-italic.woff2) format('woff2')}
+@font-face{font-family:'Libre Caslon Text';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/libre-caslon-text-latin-700-normal.woff2) format('woff2')}
 @font-face{font-family:'Caveat';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/caveat-latin-500-normal.woff2) format('woff2')}
 @font-face{font-family:'Caveat';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/caveat-latin-600-normal.woff2) format('woff2')}
 </style>
@@ -112,8 +111,8 @@
 @media (max-width:1000px){.work-grid{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:560px){.work-grid{grid-template-columns:1fr}}
 .work-card{border-radius:10px;padding:1.6rem 1.4rem 1.4rem;display:flex;flex-direction:column}
-.work-card__num{font-family:'Source Serif 4',serif;font-size:2.4rem;font-weight:700;line-height:1;opacity:.35;margin-bottom:1rem}
-.work-card h3{font-family:'Source Serif 4',serif;font-size:1.3rem;margin:0 0 .6rem;color:inherit}
+.work-card__num{font-family:'Libre Caslon Text',serif;font-size:2.4rem;font-weight:700;line-height:1;opacity:.35;margin-bottom:1rem}
+.work-card h3{font-family:'Libre Caslon Text',serif;font-size:1.3rem;margin:0 0 .6rem;color:inherit}
 .work-note{max-width:70ch;margin:1.8rem 0 0;color:var(--ink-soft)}
 .work-note strong{color:var(--burgundy)}
 .work-card p{margin:0;font-size:.97rem;line-height:1.55}
@@ -133,7 +132,7 @@
 .tl-step{position:relative}
 .tl-dot{position:absolute;left:-2rem;top:.25rem;width:1rem;height:1rem;border-radius:50%;background:var(--cream);border:2px solid var(--accent);z-index:1}
 .tl-label{display:block;font-family:'Inter',sans-serif;font-size:.78rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:.4rem}
-.tl-step h3{font-family:'Source Serif 4',serif;font-size:clamp(1.25rem,2vw,1.5rem);margin:0 0 .7rem}
+.tl-step h3{font-family:'Libre Caslon Text',serif;font-size:clamp(1.25rem,2vw,1.5rem);margin:0 0 .7rem}
 .tl-step p{color:var(--ink-soft);font-size:1rem}
 @media (min-width:900px){
   .timeline{grid-template-columns:repeat(3,1fr);gap:2.5rem;padding:2.6rem 0 0}
@@ -153,7 +152,7 @@
 .js-tl .timeline.tl-in .tl-step:nth-child(3),.js-tl .timeline.tl-in .tl-step:nth-child(3) .tl-dot{transition-delay:1.25s}
 @media (prefers-reduced-motion: reduce){.js-tl .timeline{--tl-p:1}.js-tl .tl-step,.js-tl .tl-dot{opacity:1!important;transform:none!important;transition:none!important}.js-tl .timeline::after{transition:none}}
 .article h3{font-size:1.2rem}
-.pillar details > summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.3rem 0;color:var(--teal);font-family:'Source Serif 4',serif;font-size:clamp(1.1rem,2.2vw,1.55rem);font-weight:500;line-height:1.3;transition:padding .25s ease,color .25s ease}
+.pillar details > summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.3rem 0;color:var(--teal);font-family:'Libre Caslon Text',serif;font-size:clamp(1.1rem,2.2vw,1.55rem);font-weight:500;line-height:1.3;transition:padding .25s ease,color .25s ease}
 .pillar details > summary::-webkit-details-marker{display:none}
 .pillar details > summary:hover{padding-left:1rem;color:var(--burgundy)}
 .pillar details > summary:focus-visible{outline:2px solid var(--burgundy);outline-offset:4px}
