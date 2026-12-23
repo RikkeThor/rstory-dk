@@ -114,10 +114,11 @@
 <!-- BURGUNDY HERO with logo + nav inside -->
 <section class="hero--burgundy">
   <div class="container">
-    <header class="site-header" style="background:transparent; position:static; border:0;">
+    <header class="site-header" style="background:transparent; position:relative; z-index:60; border:0; backdrop-filter:none;">
       <div class="site-header__inner" style="padding:0 0 2rem;">
         <a href="index.html" class="brand" aria-label="Rikke Thorbjørn - forside"><span class="brand__name">Rikke Thorbjørn</span><span class="brand__sub">Strategisk rådgiver · Bestyrelsesmedlem</span></a>
-        <nav class="nav" aria-label="Primær navigation">
+        <button class="nav-toggle nav-toggle--light" type="button" aria-expanded="false" aria-controls="hovednav" aria-label="Åbn menu"><span class="nav-toggle__bars"></span></button>
+        <nav class="nav" id="hovednav" aria-label="Primær navigation">
           <a href="strategi.html" style="color:rgba(250,246,236,.85);">Strategi</a>
           <a href="krisekommunikation.html" style="color:rgba(250,246,236,.85);">Krise</a>
           <a href="#bestyrelse" style="color:rgba(250,246,236,.85);">Bestyrelse</a>
@@ -386,6 +387,17 @@
     if(e.isIntersecting){e.target.classList.add('rv-in'); io.unobserve(e.target);}});},
     {threshold:0.15, rootMargin:'0px 0px -40px 0px'});
   els.forEach(function(el){io.observe(el);});
+})();
+</script>
+<script>
+(function(){
+  var btn=document.querySelector('.nav-toggle'), nav=document.getElementById('hovednav');
+  if(!btn||!nav) return;
+  function set(open){ nav.classList.toggle('is-open',open); btn.setAttribute('aria-expanded',open); btn.setAttribute('aria-label',open?'Luk menu':'Åbn menu'); }
+  btn.addEventListener('click',function(){ set(btn.getAttribute('aria-expanded')!=='true'); });
+  nav.addEventListener('click',function(e){ if(e.target.closest('a')) set(false); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') set(false); });
+  document.addEventListener('click',function(e){ if(!nav.contains(e.target)&&!btn.contains(e.target)) set(false); });
 })();
 </script>
 </body>

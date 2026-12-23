@@ -168,10 +168,54 @@ p { margin: 0 0 1.1em; }
 
 .btn--small { padding: .6rem 1.1rem; font-size: .88rem; }
 
-/* mobile nav: simple stacked when very small */
+/* ---------- Mobilmenu (burger) ---------- */
+.site-header__inner { position: relative; z-index: 60; }
+.nav-toggle {
+  display: none;
+  width: 44px; height: 44px;
+  margin-right: -10px;
+  background: transparent; border: 0; padding: 0;
+  cursor: pointer; color: var(--ink);
+  align-items: center; justify-content: center;
+}
+.nav-toggle--light { color: var(--cream); }
+.nav-toggle__bars,
+.nav-toggle__bars::before,
+.nav-toggle__bars::after {
+  display: block; width: 24px; height: 2px; border-radius: 2px;
+  background: currentColor; position: relative;
+  transition: transform .2s ease, opacity .2s ease;
+}
+.nav-toggle__bars::before, .nav-toggle__bars::after { content: ""; position: absolute; left: 0; }
+.nav-toggle__bars::before { top: -7px; }
+.nav-toggle__bars::after { top: 7px; }
+.nav-toggle[aria-expanded="true"] .nav-toggle__bars { background: transparent; }
+.nav-toggle[aria-expanded="true"] .nav-toggle__bars::before { transform: translateY(7px) rotate(45deg); background: currentColor; }
+.nav-toggle[aria-expanded="true"] .nav-toggle__bars::after { transform: translateY(-7px) rotate(-45deg); background: currentColor; }
+.nav-toggle:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; border-radius: 4px; }
+
 @media (max-width: 720px) {
-  .nav { gap: 1rem; font-size: .9rem; }
-  .nav a:not(.btn) { display: none; }
+  .nav-toggle { display: inline-flex; }
+  .nav {
+    display: none;
+    position: absolute; top: 100%; left: 0; right: 0; z-index: 60;
+    flex-direction: column; align-items: stretch; gap: 0;
+    background: var(--cream);
+    border: 1px solid var(--line); border-radius: 8px;
+    box-shadow: 0 12px 30px rgba(0,0,0,.12);
+    padding: .5rem 1.2rem 1.2rem;
+  }
+  .nav.is-open { display: flex; }
+  .nav a:not(.btn) {
+    display: block; padding: .9rem 0;
+    border-bottom: 1px solid var(--line);
+    font-size: 1.05rem;
+    color: var(--ink) !important;
+  }
+  .nav .btn { margin-top: 1rem; text-align: center; background: var(--ink) !important; color: var(--cream) !important; border-color: var(--ink) !important; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .nav-toggle__bars, .nav-toggle__bars::before, .nav-toggle__bars::after { transition: none; }
 }
 
 /* ---------- HERO ---------- */

@@ -189,7 +189,8 @@
 <header class="site-header">
   <div class="container site-header__inner">
     <a href="index.html" class="brand" aria-label="Rikke Thorbjørn - forside"><span class="brand__name">Rikke Thorbjørn</span><span class="brand__sub">Strategisk rådgiver · Bestyrelsesmedlem</span></a>
-    <nav class="nav" aria-label="Primær navigation">
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="hovednav" aria-label="Åbn menu"><span class="nav-toggle__bars"></span></button>
+        <nav class="nav" id="hovednav" aria-label="Primær navigation">
       <a href="strategi.html">Strategi</a>
       <a href="krisekommunikation.html" aria-current="page">Krise</a>
       <a href="index.html#bestyrelse">Bestyrelse</a>
@@ -457,6 +458,17 @@
   document.documentElement.classList.add('js-tl');
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){tl.classList.add('tl-in');io.disconnect();}});},{threshold:0.25});
   io.observe(tl);
+})();
+</script>
+<script>
+(function(){
+  var btn=document.querySelector('.nav-toggle'), nav=document.getElementById('hovednav');
+  if(!btn||!nav) return;
+  function set(open){ nav.classList.toggle('is-open',open); btn.setAttribute('aria-expanded',open); btn.setAttribute('aria-label',open?'Luk menu':'Åbn menu'); }
+  btn.addEventListener('click',function(){ set(btn.getAttribute('aria-expanded')!=='true'); });
+  nav.addEventListener('click',function(e){ if(e.target.closest('a')) set(false); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') set(false); });
+  document.addEventListener('click',function(e){ if(!nav.contains(e.target)&&!btn.contains(e.target)) set(false); });
 })();
 </script>
 </body>
